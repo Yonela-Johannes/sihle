@@ -1,0 +1,1490 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#f4f0e7" />
+    <meta
+      name="description"
+      content="An invitation to celebrate Sihle Nkoyi's umgidi with the Mgcina family."
+    />
+    <title>Sihle Nkoyi · Umgidi Celebration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #241b16;
+        --brown: #4a3323;
+        --gold: #b58a45;
+        --sand: #e9dfcb;
+        --paper: #f7f2e8;
+        --white: #fffdf8;
+        --muted: #75685a;
+        --line: #d9cbb3;
+        --red: #8e3430;
+        --green: #52634a;
+        --serif: "Playfair Display", Georgia, serif;
+        --sans: "DM Sans", Arial, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 24px;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--sans);
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: inherit;
+      }
+      .wrap {
+        width: min(100% - 40px, 720px);
+        margin-inline: auto;
+      }
+      .eyebrow {
+        font-size: 10px;
+        line-height: 1.5;
+        font-weight: 700;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+      }
+      .topline {
+        height: 12px;
+        background: repeating-linear-gradient(
+          135deg,
+          #211a15 0 4px,
+          #f4ead7 4px 8px,
+          #a77b3d 8px 11px,
+          #f4ead7 11px 15px
+        );
+      }
+      .hero {
+        position: relative;
+        isolation: isolate;
+        min-height: 94svh;
+        display: grid;
+        align-items: end;
+        overflow: hidden;
+        background: #241b16;
+        color: var(--white);
+      }
+      .hero:before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -2;
+        background:
+          radial-gradient(
+            ellipse at 50% 18%,
+            rgba(181, 138, 69, 0.22),
+            transparent 42%
+          ),
+          linear-gradient(180deg, #3b2b20 0%, #241b16 100%);
+      }
+      .hero:after {
+        content: "";
+        position: absolute;
+        inset: 14px;
+        z-index: -1;
+        border: 1px solid rgba(226, 194, 135, 0.55);
+        pointer-events: none;
+      }
+      .hero-inner {
+        padding: 100px 0 54px;
+        text-align: center;
+      }
+      .crest {
+        width: min(86%, 330px);
+        margin: 0 auto 34px;
+        filter: drop-shadow(0 8px 24px rgba(0, 0, 0, 0.25));
+      }
+      .hero .eyebrow {
+        color: #ead4a9;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin-top: 0;
+      }
+      h1 {
+        font: 600 clamp(3.2rem, 12vw, 6.5rem)/0.98 var(--serif);
+        letter-spacing: -0.045em;
+        margin: 18px 0 20px;
+      }
+      h1 span {
+        display: block;
+        color: #e3c18a;
+        font-style: italic;
+        font-size: 0.78em;
+        margin-top: 9px;
+      }
+      .hero-sub {
+        font: 500 15px/1.7 var(--sans);
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #f2eadc;
+      }
+      .hero-date {
+        display: inline-flex;
+        align-items: center;
+        gap: 13px;
+        margin-top: 28px;
+        padding: 12px 18px;
+        border-top: 1px solid #d9bd8c;
+        border-bottom: 1px solid #d9bd8c;
+        color: #f5e8d0;
+      }
+      .hero-date strong {
+        font: 500 22px var(--serif);
+        letter-spacing: 0.03em;
+      }
+      .scroll-cue {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        margin-top: 34px;
+        text-decoration: none;
+        color: #f4e8d4;
+      }
+      .scroll-cue b {
+        font-size: 18px;
+        font-weight: 400;
+      }
+      .intro {
+        padding: 88px 0 82px;
+        text-align: center;
+      }
+      .intro h2,
+      .section-title {
+        font: 500 clamp(2.3rem, 8vw, 4rem)/1.08 var(--serif);
+        letter-spacing: -0.035em;
+      }
+      .intro h2 em,
+      .section-title em {
+        color: var(--red);
+        font-weight: 500;
+      }
+      .intro-copy {
+        max-width: 560px;
+        margin: 24px auto 0;
+        color: #5d5146;
+        font: 17px/1.85 var(--serif);
+      }
+      .signature {
+        margin-top: 28px;
+        color: var(--brown);
+        font: italic 21px var(--serif);
+      }
+      .divider {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        color: var(--gold);
+        margin: 32px auto;
+      }
+      .divider:before,
+      .divider:after {
+        content: "";
+        width: 55px;
+        height: 1px;
+        background: var(--gold);
+      }
+      .count-section {
+        background: var(--ink);
+        color: var(--white);
+        padding: 74px 0;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+      .count-section:before,
+      .count-section:after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        height: 8px;
+        opacity: 0.8;
+        background: repeating-linear-gradient(
+          135deg,
+          #d0a65f 0 3px,
+          transparent 3px 7px,
+          #f5ead7 7px 10px,
+          transparent 10px 14px
+        );
+      }
+      .count-section:before {
+        top: 0;
+      }
+      .count-section:after {
+        bottom: 0;
+      }
+      .count-section .eyebrow {
+        color: #d7b77f;
+      }
+      .count-section h2 {
+        font: 500 clamp(2rem, 7vw, 3.2rem) var(--serif);
+        margin: 16px 0 0;
+      }
+      .countdown {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 10px;
+        max-width: 500px;
+        margin: 38px auto 0;
+      }
+      .time {
+        padding: 17px 5px;
+        border: 1px solid rgba(224, 194, 143, 0.35);
+        background: rgba(255, 255, 255, 0.035);
+      }
+      .time strong {
+        display: block;
+        color: #e4c18a;
+        font: 500 clamp(2rem, 8vw, 3rem)/1 var(--serif);
+        font-variant-numeric: tabular-nums;
+      }
+      .time span {
+        display: block;
+        margin-top: 10px;
+        color: #c9bdac;
+        font-size: 9px;
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+      }
+      .count-note {
+        margin: 24px 0 0;
+        color: #c9bdac;
+        font-size: 12px;
+      }
+      .details {
+        padding: 82px 0;
+      }
+      .section-head {
+        text-align: center;
+        margin-bottom: 38px;
+      }
+      .section-head .eyebrow {
+        color: var(--red);
+      }
+      .section-title {
+        margin: 13px 0 0;
+      }
+      .detail-card {
+        background: var(--white);
+        border: 1px solid var(--line);
+        padding: 30px;
+        margin: 14px 0;
+      }
+      .detail-card .eyebrow {
+        color: var(--gold);
+      }
+      .detail-card h3 {
+        font: 500 27px var(--serif);
+        margin: 9px 0;
+      }
+      .detail-card p {
+        color: var(--muted);
+        line-height: 1.75;
+        margin: 0;
+      }
+      .detail-icon {
+        width: 42px;
+        height: 42px;
+        border: 1px solid var(--line);
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        color: var(--red);
+        font-size: 18px;
+        margin-bottom: 20px;
+      }
+      .programme {
+        padding: 12px 0 86px;
+      }
+      .timeline {
+        max-width: 530px;
+        margin: 36px auto 0;
+        border-left: 1px solid #c8b38f;
+        padding-left: 25px;
+      }
+      .timeline-item {
+        position: relative;
+        padding: 0 0 27px;
+      }
+      .timeline-item:before {
+        content: "";
+        position: absolute;
+        width: 9px;
+        height: 9px;
+        background: var(--red);
+        border: 3px solid var(--paper);
+        box-shadow: 0 0 0 1px var(--red);
+        border-radius: 50%;
+        left: -31px;
+        top: 4px;
+      }
+      .timeline-item p {
+        margin: 0;
+        color: var(--muted);
+        font: 16px/1.6 var(--serif);
+      }
+      .timeline-item .eyebrow {
+        color: var(--gold);
+        margin-bottom: 5px;
+      }
+      .heritage {
+        background: #e8dfce;
+        padding: 76px 0;
+        text-align: center;
+        position: relative;
+      }
+      .heritage-inner {
+        max-width: 570px;
+      }
+      .heritage .eyebrow {
+        color: var(--red);
+      }
+      .heritage p {
+        font: 17px/1.85 var(--serif);
+        color: #5d5146;
+        margin: 22px 0 0;
+      }
+      .attire {
+        margin-top: 30px;
+        padding: 20px;
+        border: 1px solid #cbb99b;
+        color: var(--brown);
+        font-size: 13px;
+        line-height: 1.7;
+      }
+      .rsvp {
+        background: var(--ink);
+        color: var(--white);
+        padding: 80px 0;
+        position: relative;
+      }
+      .rsvp .section-head .eyebrow {
+        color: #d8b77f;
+      }
+      .rsvp .section-title {
+        color: var(--white);
+      }
+      .rsvp-intro {
+        max-width: 500px;
+        margin: 18px auto 0;
+        text-align: center;
+        color: #d3c7b6;
+        line-height: 1.75;
+      }
+      form {
+        background: var(--paper);
+        color: var(--ink);
+        padding: clamp(22px, 5vw, 38px);
+        max-width: 560px;
+        margin: 38px auto 0;
+      }
+      .field {
+        display: block;
+        margin-bottom: 23px;
+      }
+      label,
+      .legend {
+        font-size: 10px;
+        font-weight: 700;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: #75685a;
+      }
+      input,
+      select,
+      textarea {
+        font: 16px var(--sans);
+        color: var(--ink);
+        width: 100%;
+        border: 0;
+        border-bottom: 1px solid #cbbda8;
+        background: transparent;
+        padding: 13px 0 11px;
+        outline: none;
+        border-radius: 0;
+      }
+      input:focus,
+      select:focus,
+      textarea:focus {
+        border-color: var(--red);
+      }
+      textarea {
+        resize: vertical;
+        min-height: 80px;
+      }
+      fieldset {
+        border: 0;
+        padding: 0;
+        margin: 0 0 24px;
+      }
+      .choice {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        padding: 14px;
+        border: 1px solid #ddd1bf;
+        margin-top: 9px;
+        font-size: 14px;
+        letter-spacing: 0;
+        text-transform: none;
+        font-weight: 500;
+        color: var(--ink);
+      }
+      .choice input {
+        width: 17px;
+        height: 17px;
+        accent-color: var(--red);
+        padding: 0;
+      }
+      .submit {
+        width: 100%;
+        border: 0;
+        background: var(--red);
+        color: white;
+        padding: 17px 20px;
+        font: 700 10px var(--sans);
+        letter-spacing: 0.18em;
+        text-transform: uppercase;
+        cursor: pointer;
+        margin-top: 4px;
+      }
+      .submit:hover {
+        background: #702824;
+      }
+      .form-note {
+        font-size: 11px;
+        line-height: 1.6;
+        color: #75685a;
+        margin: 14px 0 0;
+      }
+      .success {
+        display: none;
+        background: var(--paper);
+        color: var(--ink);
+        padding: 28px;
+        text-align: center;
+        max-width: 560px;
+        margin: 24px auto 0;
+      }
+      .success h3 {
+        font: 500 30px var(--serif);
+        margin: 10px 0;
+      }
+      .success p {
+        color: var(--muted);
+        line-height: 1.7;
+      }
+      .success a,
+      .copy-btn {
+        display: inline-block;
+        background: #52634a;
+        color: white;
+        text-decoration: none;
+        padding: 14px 18px;
+        margin: 7px 4px 0;
+        border: 0;
+        font: 700 10px var(--sans);
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        cursor: pointer;
+      }
+      footer {
+        background: #17120f;
+        color: #d7cbb9;
+        text-align: center;
+        padding: 40px 20px 30px;
+      }
+      .footer-mark {
+        font: 500 26px var(--serif);
+        color: #d9b779;
+      }
+      footer p {
+        font: italic 15px var(--serif);
+        margin: 9px 0 0;
+        color: #b8aa97;
+      }
+      .footer-bottom {
+        border-top: 1px solid #ffffff20;
+        margin: 28px auto 0;
+        padding-top: 18px;
+        max-width: 650px;
+        font-size: 9px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: #9b8c79;
+      }
+      .music {
+        position: fixed;
+        right: 17px;
+        bottom: calc(16px + env(safe-area-inset-bottom));
+        z-index: 5;
+        border: 1px solid #d7bd8b;
+        background: #241b16;
+        color: #f4e8d4;
+        border-radius: 99px;
+        padding: 12px 16px;
+        font: 700 10px var(--sans);
+        letter-spacing: 0.08em;
+        cursor: pointer;
+      }
+      .music[hidden] {
+        display: none;
+      }
+      @media (min-width: 700px) {
+        .hero-inner {
+          padding-bottom: 65px;
+        }
+        .intro {
+          padding-block: 110px;
+        }
+        .details {
+          padding-block: 100px;
+        }
+        .detail-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 14px;
+        }
+        .detail-card {
+          margin: 0;
+        }
+      }
+      @media (max-width: 380px) {
+        .wrap {
+          width: min(100% - 30px, 720px);
+        }
+        .countdown {
+          gap: 5px;
+        }
+        .time {
+          padding: 14px 2px;
+        }
+        .time span {
+          font-size: 8px;
+          letter-spacing: 0.12em;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+      }
+
+      /* Editorial invitation treatment */
+      :root {
+        --ink: #211e19;
+        --brown: #43382c;
+        --gold: #9a7137;
+        --sand: #e6ddcc;
+        --paper: #f4f0e7;
+        --white: #fbf9f3;
+        --muted: #6e675d;
+        --line: #d2c8b7;
+        --red: #6b4931;
+        --green: #52634a;
+      }
+      .topline {
+        height: 10px;
+        background: repeating-linear-gradient(
+          135deg,
+          #211e19 0 5px,
+          #f4f0e7 5px 9px,
+          #a98042 9px 12px,
+          #f4f0e7 12px 16px
+        );
+      }
+      .hero {
+        min-height: 100svh;
+        align-items: center;
+        background: #e9e1d2;
+        color: var(--ink);
+      }
+      .hero:before {
+        z-index: -2;
+        background:
+          radial-gradient(ellipse at 75% 40%, #d9c8a8 0, transparent 46%),
+          linear-gradient(115deg, #f5f1e8 0%, #e7dece 100%);
+      }
+      .hero:after {
+        inset: 14px;
+        border-color: #9b7849;
+      }
+      .hero-inner {
+        width: min(100% - 52px, 1120px);
+        padding: 66px 0;
+        display: grid;
+        grid-template-columns: minmax(250px, 0.85fr) 1fr;
+        grid-template-areas: "portrait intro" "portrait name" "portrait clan" "portrait sub" "portrait invite" "portrait date" "portrait action";
+        align-items: center;
+        justify-items: start;
+        text-align: left;
+        column-gap: clamp(35px, 8vw, 110px);
+      }
+      .portrait-slot {
+        grid-area: portrait;
+        position: relative;
+        width: 100%;
+        max-width: 430px;
+        justify-self: center;
+        align-self: center;
+        padding: 13px;
+        border: 1px solid #9c7847;
+        box-shadow: 12px 12px 0 #d1c2a6;
+      }
+      .portrait-slot:before {
+        content: "";
+        position: absolute;
+        inset: 5px;
+        border: 1px solid #d3c3a2;
+        pointer-events: none;
+        z-index: 1;
+      }
+      .portrait-slot img {
+        display: block;
+        width: 100%;
+        height: min(70svh, 680px);
+        min-height: 380px;
+        object-fit: contain;
+        object-position: center bottom;
+      }
+      .hero-inner > .eyebrow:not(.scroll-cue) {
+        grid-area: intro;
+        color: #6b4931;
+      }
+      h1 {
+        grid-area: name;
+        font-size: clamp(3.4rem, 7.3vw, 6.8rem);
+        margin: 13px 0 13px;
+        color: var(--ink);
+      }
+      h1 span {
+        display: inline;
+        color: #654a31;
+        font-style: italic;
+        font-size: 0.62em;
+        margin: 0 0 0 0.12em;
+      }
+      .hero-sub {
+        grid-area: sub;
+        color: #554a3d;
+        font-size: 14px;
+        letter-spacing: 0.2em;
+      }
+      .clan-mark {
+        grid-area: clan;
+        margin: 8px 0 4px;
+        color: #6b4931;
+        font: italic 500 clamp(1.6rem, 3vw, 2.4rem) var(--serif);
+        letter-spacing: 0.05em;
+      }
+      .invite-line {
+        grid-area: invite;
+        position: relative;
+        max-width: 500px;
+        margin: 15px 0 0;
+        padding: 14px 0;
+        text-align: center;
+        color: #654a31;
+        font: 700 clamp(1.18rem, 2.1vw, 1.55rem)/1.72 var(--serif);
+        letter-spacing: 0.025em;
+      }
+      .invite-line:before,
+      .invite-line:after {
+        content: "✦";
+        display: block;
+        color: #9a7137;
+        font: normal 11px var(--sans);
+        letter-spacing: 0.5em;
+      }
+      .invite-line:before {
+        margin: 0 auto 8px;
+      }
+      .invite-line:after {
+        margin: 8px auto 0;
+      }
+      .invite-line span {
+        display: block;
+      }
+      .hero-date {
+        grid-area: date;
+        margin-top: 24px;
+        border-color: #9b7849;
+        color: var(--ink);
+      }
+      .hero-date strong {
+        font-size: 20px;
+      }
+      .scroll-cue {
+        grid-area: action;
+        margin-top: 25px;
+        padding: 15px 21px;
+        background: #29251f;
+        color: #faf7ef;
+        text-decoration: none;
+        transition:
+          background 0.2s,
+          transform 0.2s;
+      }
+      .scroll-cue:hover {
+        background: #654a31;
+        transform: translateY(-2px);
+      }
+      .scroll-cue b {
+        font-size: 16px;
+      }
+      .intro {
+        padding: 96px 0;
+      }
+      .intro h2 em,
+      .section-title em {
+        color: #765333;
+      }
+      .divider {
+        color: #765333;
+        gap: 16px;
+      }
+      .divider:before,
+      .divider:after {
+        background: #a78a5e;
+      }
+      .count-section {
+        background: #28251f;
+      }
+      .count-section:before,
+      .count-section:after {
+        height: 6px;
+        background: repeating-linear-gradient(
+          135deg,
+          #bc965e 0 3px,
+          transparent 3px 8px,
+          #eee4d0 8px 10px,
+          transparent 10px 15px
+        );
+      }
+      .details {
+        padding-block: 92px;
+      }
+      .detail-card {
+        padding: 28px;
+        background: transparent;
+        border: 0;
+        border-top: 1px solid var(--line);
+      }
+      .detail-icon {
+        border-radius: 0;
+        border-color: #b8a585;
+        color: #765333;
+      }
+      .detail-card h3 {
+        font-size: 24px;
+      }
+      .venue-card {
+        grid-column: 1/-1;
+      }
+      .map-frame {
+        width: 100%;
+        height: clamp(270px, 42vw, 420px);
+        display: block;
+        border: 0;
+        margin: 22px 0 15px;
+        background: #e6ddcc;
+      }
+      .venue-address {
+        font-size: 15px !important;
+        color: var(--ink) !important;
+      }
+      .map-link {
+        display: inline-flex;
+        margin-top: 13px;
+        gap: 8px;
+        color: #654a31;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 4px;
+      }
+      .programme {
+        padding-block: 15px 88px;
+      }
+      .programme-note {
+        max-width: 540px;
+        margin: 28px auto 0;
+        padding: 15px;
+        border: 1px solid #c9b99b;
+        text-align: center;
+        color: #5d5146;
+        font-size: 12px;
+        line-height: 1.7;
+      }
+      .heritage {
+        background: #e8dfce;
+        text-align: left;
+      }
+      .heritage-inner {
+        max-width: 1080px;
+        display: grid;
+        grid-template-columns: 1fr minmax(250px, 0.78fr);
+        grid-template-areas: "eyebrow photo" "heading photo" "copy photo" "attire photo";
+        column-gap: clamp(30px, 8vw, 100px);
+        align-items: center;
+      }
+      .heritage .eyebrow {
+        grid-area: eyebrow;
+      }
+      .heritage .section-title {
+        grid-area: heading;
+      }
+      .heritage p:not(.eyebrow) {
+        grid-area: copy;
+      }
+      .secondary-photo {
+        grid-area: photo;
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #9c7847;
+        transform: rotate(1deg);
+      }
+      .secondary-photo img {
+        display: block;
+        width: 100%;
+        height: clamp(360px, 48vw, 570px);
+        object-fit: cover;
+        object-position: center;
+      }
+      .attire {
+        grid-area: attire;
+        text-align: left;
+      }
+      .rsvp {
+        background: #28251f;
+      }
+      .submit {
+        background: #654a31;
+      }
+      .submit:hover {
+        background: #473322;
+      }
+      .success a,
+      .copy-btn {
+        background: #52634a;
+      }
+      .music {
+        right: 18px;
+        bottom: calc(18px + env(safe-area-inset-bottom));
+        border-color: #aa8b5b;
+        background: #29251f;
+        padding: 13px 17px;
+        box-shadow: none;
+        transition: background 0.2s;
+      }
+      .music:hover {
+        background: #654a31;
+      }
+      .music[aria-pressed="true"]:before {
+        content: "♫  ";
+      }
+      .audio-status {
+        position: fixed;
+        right: 18px;
+        bottom: calc(70px + env(safe-area-inset-bottom));
+        z-index: 5;
+        max-width: min(300px, calc(100vw - 36px));
+        padding: 10px 13px;
+        background: #29251f;
+        color: #faf7ef;
+        font-size: 12px;
+      }
+      .reveal {
+        opacity: 1;
+        transform: translateY(14px);
+        transition: transform 0.65s ease;
+      }
+      .reveal.is-visible {
+        transform: none;
+      }
+      :focus-visible {
+        outline: 3px solid #a98042;
+        outline-offset: 4px;
+      }
+      @media (min-width: 700px) {
+        .detail-grid {
+          grid-template-columns: 1fr 1fr;
+          gap: 34px;
+        }
+        .venue-card {
+          grid-column: 1/-1;
+        }
+      }
+      @media (max-width: 699px) {
+        .hero {
+          min-height: auto;
+        }
+        .hero-inner {
+          width: min(100% - 44px, 520px);
+          grid-template-columns: 1fr;
+          grid-template-areas: "portrait" "intro" "name" "clan" "sub" "invite" "date" "action";
+          justify-items: center;
+          text-align: center;
+          padding: 18px 0 24px;
+          row-gap: 0;
+        }
+        .portrait-slot {
+          width: min(52vw, 210px);
+          margin-bottom: 14px;
+          padding: 9px;
+          box-shadow: 8px 8px 0 #d1c2a6;
+        }
+        .portrait-slot img {
+          height: min(27svh, 220px);
+          min-height: 185px;
+        }
+        .hero-inner > .eyebrow:not(.scroll-cue) {
+          font-size: 9px;
+        }
+        .hero h1 {
+          font-size: clamp(2.8rem, 13vw, 4.2rem);
+          margin: 7px 0;
+        }
+        .hero-sub {
+          margin: 4px 0;
+        }
+        .clan-mark {
+          margin: 1px 0 0;
+        }
+        .invite-line {
+          width: 100%;
+          max-width: 440px;
+          margin-top: 7px;
+          padding: 7px 0;
+          font-size: clamp(1.08rem, 4.6vw, 1.28rem);
+          line-height: 1.38;
+          letter-spacing: 0.015em;
+        }
+        .invite-line:before {
+          margin-bottom: 4px;
+        }
+        .invite-line:after {
+          margin-top: 4px;
+        }
+        .invite-line span {
+          white-space: nowrap;
+        }
+        .invite-line span:last-child {
+          font-size: clamp(0.9rem, 4vw, 1rem);
+          letter-spacing: 0;
+        }
+        .hero-date {
+          margin-top: 10px;
+          padding: 9px 14px;
+        }
+        .scroll-cue {
+          margin-top: 10px;
+          padding: 11px 14px;
+        }
+        .music {
+          font-size: 9px;
+          padding: 10px 12px;
+        }
+        .heritage-inner {
+          display: flex;
+          flex-direction: column;
+          align-items: stretch;
+          text-align: center;
+        }
+        .secondary-photo {
+          max-width: 390px;
+          align-self: center;
+          margin-top: 32px;
+          transform: none;
+        }
+        .secondary-photo img {
+          height: min(115vw, 490px);
+        }
+        .attire {
+          text-align: center;
+        }
+        .intro {
+          padding-block: 76px;
+        }
+        .details {
+          padding-block: 72px;
+        }
+        .detail-card {
+          padding: 24px 8px;
+        }
+        .map-frame {
+          height: 310px;
+        }
+        .music {
+          right: 12px;
+          bottom: calc(12px + env(safe-area-inset-bottom));
+        }
+      }
+      @media (max-width: 380px) {
+        .portrait-slot img {
+          min-height: 185px;
+        }
+        .hero-date strong {
+          font-size: 17px;
+        }
+        .map-frame {
+          height: 270px;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          scroll-behavior: auto !important;
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          transition-duration: 0.01ms !important;
+        }
+        .reveal {
+          opacity: 1;
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="topline"></div>
+    <header class="hero" id="top">
+      <div class="hero-inner wrap">
+        <div class="portrait-slot">
+          <img
+            src="./sihle.png"
+            alt="Portrait of Sihle Nkoyi"
+            fetchpriority="high"
+            decoding="async"
+          />
+        </div>
+        <p class="eyebrow">An invitation to celebrate</p>
+        <h1>Sihle <span>Nkoyi</span></h1>
+        <p class="clan-mark">Mgcina</p>
+        <p class="hero-sub">Umgidi Celebration</p>
+        <p class="invite-line" lang="xh">
+          <span>Silusapho lamaGcina,</span><span>ooTyhopho,</span
+          ><span>ooNokwindla,</span
+          ><span>siyanimema kumgidi wonyana wethu</span>
+        </p>
+        <div class="hero-date">
+          <strong>26 December</strong><span aria-hidden="true">✦</span
+          ><strong>2026</strong>
+        </div>
+        <a class="scroll-cue eyebrow" href="#welcome"
+          >Explore Invitation <b aria-hidden="true">↓</b></a
+        >
+      </div>
+    </header>
+
+    <main>
+      <section class="intro wrap" id="welcome">
+        <p class="eyebrow" style="color: var(--red)">Molweni · Siyanimema</p>
+        <h2>Rooted in family.<br /><em>Honoured in heritage.</em></h2>
+        <div class="divider" aria-hidden="true">✦</div>
+        <p class="intro-copy">
+          With grateful hearts, we invite you to join us as we celebrate Sihle
+          Nkoyi’s umgidi. It is a day to honour family, culture, belonging and
+          the journey that brings us together.
+        </p>
+        <p class="intro-copy">
+          Your presence will make this occasion even more meaningful. We look
+          forward to sharing this special day with you.
+        </p>
+        <p class="signature">With love, the family</p>
+      </section>
+
+      <section class="count-section">
+        <div class="wrap">
+          <p class="eyebrow">The countdown</p>
+          <h2>Until we gather together</h2>
+          <div class="countdown" aria-label="Countdown to 26 December 2026">
+            <div class="time">
+              <strong data-unit="days">--</strong><span>Days</span>
+            </div>
+            <div class="time">
+              <strong data-unit="hours">--</strong><span>Hours</span>
+            </div>
+            <div class="time">
+              <strong data-unit="minutes">--</strong><span>Minutes</span>
+            </div>
+            <div class="time">
+              <strong data-unit="seconds">--</strong><span>Seconds</span>
+            </div>
+          </div>
+          <p class="count-note" id="countNote">
+            26 December 2026 · 12:00 SAST countdown target (event time to be
+            confirmed)
+          </p>
+        </div>
+      </section>
+
+      <section class="details wrap">
+        <div class="section-head">
+          <p class="eyebrow">Make a note</p>
+          <h2 class="section-title">The day, <em>the details.</em></h2>
+        </div>
+        <div class="detail-grid">
+          <article class="detail-card">
+            <div class="detail-icon" aria-hidden="true">◷</div>
+            <p class="eyebrow">Date</p>
+            <h3>Saturday, 26 December 2026</h3>
+            <p>We look forward to celebrating Sihle Nkoyi’s Umgidi with you.</p>
+          </article>
+          <article class="detail-card venue-card" id="venue">
+            <div class="detail-icon" aria-hidden="true">⌖</div>
+            <p class="eyebrow">Gather with us · Venue</p>
+            <h3>Bardale Village</h3>
+            <iframe
+              class="map-frame"
+              title="Map to 24 Sunflax Street, Bardale Village, Western Cape"
+              src="https://maps.google.com/maps?q=24%20Sunflax%20Street%2C%20Bardale%20Village%2C%20Western%20Cape%2C%20South%20Africa&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+            <p class="venue-address">
+              24 Sunflax Street, Bardale Village, Western Cape, South Africa.
+            </p>
+            <a
+              class="map-link"
+              href="https://www.google.com/maps/dir/?api=1&amp;destination=24%20Sunflax%20Street%2C%20Bardale%20Village%2C%20Western%20Cape%2C%20South%20Africa"
+              target="_blank"
+              rel="noopener"
+              >Open in Google Maps <span aria-hidden="true">↗</span></a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section class="programme wrap">
+        <div class="section-head">
+          <p class="eyebrow">A day to remember</p>
+          <h2 class="section-title">A celebration <em>of togetherness.</em></h2>
+        </div>
+        <div class="timeline">
+          <div class="timeline-item">
+            <p class="eyebrow">Arrival</p>
+            <p>Welcome and gathering.</p>
+          </div>
+          <div class="timeline-item">
+            <p class="eyebrow">Umgidi</p>
+            <p>Celebrating Sihle Nkoyi and this meaningful occasion.</p>
+          </div>
+          <div class="timeline-item">
+            <p class="eyebrow">Together</p>
+            <p>Time to share the celebration with family and friends.</p>
+          </div>
+        </div>
+        <p class="programme-note">
+          <strong
+            >Provisional programme — timings and details are to be confirmed by
+            the family.</strong
+          ><br />This outline is a guide only; please check back for confirmed
+          arrangements.
+        </p>
+      </section>
+
+      <section class="heritage">
+        <div class="wrap heritage-inner">
+          <p class="eyebrow">Isiduko · Mgcina</p>
+          <h2 class="section-title">Our roots.<br /><em>Our story.</em></h2>
+          <p>
+            We gather with pride in the traditions and connections that shape
+            us. This celebration honours Sihle Nkoyi, the Mgcina name and the
+            bonds that bring us together.
+          </p>
+          <div class="secondary-photo">
+            <img
+              src="./sihle.png"
+              alt="Sihle Nkoyi, in a second portrait view"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="attire">
+            <strong>Traditional attire is warmly welcomed.</strong><br />Wear
+            what feels meaningful to you as we celebrate together.
+          </div>
+        </div>
+      </section>
+
+      <section class="intro wrap" style="padding-bottom: 78px">
+        <p class="eyebrow" style="color: var(--red)">With love & gratitude</p>
+        <h2>Your presence<br />is our <em>greatest gift.</em></h2>
+        <p class="intro-copy">
+          Thank you for being part of this special milestone. We look forward to
+          welcoming you and celebrating as one.
+        </p>
+        <div class="divider" aria-hidden="true">✦</div>
+        <p class="signature">Siyabulela · Enkosi</p>
+      </section>
+
+      <section class="rsvp" id="rsvp">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="eyebrow">Kindly respond</p>
+            <h2 class="section-title">RSVP</h2>
+            <p class="rsvp-intro">
+              Please let the family know whether you’ll be joining us. Your
+              response will help with the arrangements.
+            </p>
+          </div>
+          <form id="rsvpForm">
+            <div class="field">
+              <label for="guestName">Your full name</label>
+              <input
+                id="guestName"
+                name="name"
+                autocomplete="name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+            <fieldset>
+              <legend class="legend">Will you be attending?</legend>
+              <label class="choice"
+                ><input
+                  type="radio"
+                  name="attendance"
+                  value="Joyfully accepting"
+                  checked
+                />
+                Joyfully accepting</label
+              >
+              <label class="choice"
+                ><input
+                  type="radio"
+                  name="attendance"
+                  value="Regretfully unable to attend"
+                />
+                Regretfully unable to attend</label
+              >
+            </fieldset>
+            <div class="field" id="guestCountField">
+              <label for="guestCount">How many people in your party?</label>
+              <select id="guestCount" name="guests">
+                <option value="1">1 guest</option>
+                <option value="2">2 guests</option>
+                <option value="3">3 guests</option>
+                <option value="4">4 guests</option>
+                <option value="5">5 guests</option>
+                <option value="6+">6 or more guests</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">A message for the family · Optional</label>
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Share your well wishes..."
+              ></textarea>
+            </div>
+            <button class="submit" type="submit">Prepare my RSVP ↗</button>
+            <p class="form-note">
+              Your RSVP will be prepared for you to send to the family on
+              WhatsApp. It is not submitted automatically.
+            </p>
+          </form>
+          <div class="success" id="success" role="status" aria-live="polite">
+            <p class="eyebrow" style="color: var(--red)">Enkosi</p>
+            <h3 id="successTitle">Thank you for responding.</h3>
+            <p id="successText">
+              Your RSVP message is ready. Send it to the family to confirm your
+              response.
+            </p>
+            <a id="whatsappLink" href="#" target="_blank" rel="noopener"
+              >Open WhatsApp ↗</a
+            >
+            <button class="copy-btn" id="copyBtn" type="button">
+              Copy RSVP
+            </button>
+            <p id="copyStatus" class="form-note"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <audio id="invitationMusic" src="./imgidi.mp3" preload="none" loop></audio>
+    <button
+      class="music"
+      id="musicButton"
+      type="button"
+      aria-label="Play invitation music"
+      aria-pressed="false"
+    >
+      ♫ &nbsp; Play music
+    </button>
+    <p
+      class="audio-status"
+      id="audioStatus"
+      role="status"
+      aria-live="polite"
+      hidden
+    ></p>
+
+    <footer>
+      <div class="footer-mark">Sihle Nkoyi</div>
+      <p>Umgidi Celebration · Mgcina</p>
+      <div class="footer-bottom">
+        26 December 2026 · With pride, with love, together
+      </div>
+    </footer>
+
+    <script>
+      const EVENT_DATE = new Date("2026-12-26T12:00:00+02:00");
+      const WHATSAPP_NUMBER = "27750155337";
+
+      const units = {
+        days: document.querySelector('[data-unit="days"]'),
+        hours: document.querySelector('[data-unit="hours"]'),
+        minutes: document.querySelector('[data-unit="minutes"]'),
+        seconds: document.querySelector('[data-unit="seconds"]'),
+      };
+      const countNote = document.getElementById("countNote");
+
+      function updateCountdown() {
+        const remaining = EVENT_DATE.getTime() - Date.now();
+        if (remaining <= 0) {
+          Object.values(units).forEach((el) => (el.textContent = "00"));
+          countNote.textContent = "The celebration day is here. Siyavuyisana!";
+          return;
+        }
+        const seconds = Math.floor(remaining / 1000);
+        units.days.textContent = String(Math.floor(seconds / 86400)).padStart(
+          2,
+          "0",
+        );
+        units.hours.textContent = String(
+          Math.floor((seconds % 86400) / 3600),
+        ).padStart(2, "0");
+        units.minutes.textContent = String(
+          Math.floor((seconds % 3600) / 60),
+        ).padStart(2, "0");
+        units.seconds.textContent = String(seconds % 60).padStart(2, "0");
+      }
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+
+      const music = document.getElementById("invitationMusic");
+      const musicButton = document.getElementById("musicButton");
+      const audioStatus = document.getElementById("audioStatus");
+      musicButton.addEventListener("click", async () => {
+        if (music.paused) {
+          try {
+            await music.play();
+            musicButton.textContent = "♫  Pause music";
+            musicButton.setAttribute("aria-label", "Pause invitation music");
+            musicButton.setAttribute("aria-pressed", "true");
+            audioStatus.hidden = true;
+          } catch {
+            audioStatus.textContent =
+              "Music could not be loaded. Please check that imgidi.mp3 is available.";
+            audioStatus.hidden = false;
+          }
+        } else {
+          music.pause();
+          musicButton.textContent = "♫  Play music";
+          musicButton.setAttribute("aria-label", "Play invitation music");
+          musicButton.setAttribute("aria-pressed", "false");
+        }
+      });
+      music.addEventListener("error", () => {
+        audioStatus.textContent =
+          "Music could not be loaded. Please check that imgidi.mp3 is available.";
+        audioStatus.hidden = false;
+      });
+
+      const revealObserver = new IntersectionObserver(
+        (entries) =>
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              revealObserver.unobserve(entry.target);
+            }
+          }),
+        { threshold: 0.12 },
+      );
+      document.querySelectorAll("main section").forEach((section) => {
+        section.classList.add("reveal");
+        revealObserver.observe(section);
+      });
+
+      const form = document.getElementById("rsvpForm");
+      const success = document.getElementById("success");
+      let rsvpMessage = "";
+
+      form.addEventListener("change", (event) => {
+        if (event.target.name === "attendance") {
+          document.getElementById("guestCountField").hidden =
+            event.target.value !== "Joyfully accepting";
+        }
+      });
+
+      form.addEventListener("submit", (event) => {
+        event.preventDefault();
+        if (!form.reportValidity()) return;
+        const data = new FormData(form);
+        const name = String(data.get("name")).trim();
+        const attending = data.get("attendance") === "Joyfully accepting";
+        const note = String(data.get("message") || "").trim();
+        rsvpMessage = [
+          "RSVP — Sihle Nkoyi Umgidi Celebration",
+          "Clan: Mgcina",
+          "Date: 26 December 2026",
+          `Name: ${name}`,
+          `Response: ${attending ? "Attending" : "Unable to attend"}`,
+          ...(attending ? [`Guests: ${data.get("guests")}`] : []),
+          ...(note ? [`Message: ${note}`] : []),
+        ].join("\n");
+
+        document.getElementById("successTitle").textContent = attending
+          ? `We look forward to seeing you, ${name}.`
+          : `Thank you, ${name}. You’ll be missed.`;
+
+        const whatsapp = document.getElementById("whatsappLink");
+        whatsapp.href = WHATSAPP_NUMBER
+          ? `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(rsvpMessage)}`
+          : `https://api.whatsapp.com/send?text=${encodeURIComponent(rsvpMessage)}`;
+        form.hidden = true;
+        success.style.display = "block";
+        success.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
+
+      document.getElementById("copyBtn").addEventListener("click", async () => {
+        const status = document.getElementById("copyStatus");
+        try {
+          await navigator.clipboard.writeText(rsvpMessage);
+          status.textContent =
+            "RSVP copied. You can now paste it into WhatsApp.";
+        } catch {
+          status.textContent =
+            "Copy is unavailable in this browser. Use the Open WhatsApp button instead.";
+        }
+      });
+    </script>
+  </body>
+</html>
