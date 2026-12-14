@@ -1,8 +1,8 @@
 (() => {
   "use strict";
 
-  const EVENT_DATE = new Date("2026-12-26T12:00:00+02:00");
-  const WHATSAPP_NUMBER = "27750155337";
+  const EVENT_DATE = new Date("2026-12-25T11:00:00+02:00");
+  const WHATSAPP_NUMBER = "27795366870";
   const AUDIO_PATH = "./public/assets/audio.mp3";
   const byId = (id) => document.getElementById(id);
 
@@ -231,7 +231,7 @@
       rsvpMessage = [
         "RSVP — Sihle Nkoyi Umgidi Celebration",
         "Clan: Mgcina",
-        "Date: 26 December 2026",
+        "Date: 25 December 2026",
         `Name: ${name}`,
         `${strings?.attendanceLabel || "Response"}: ${attending ? strings?.accept || "Attending" : strings?.decline || "Unable to attend"}`,
         ...(attending
